@@ -5,6 +5,12 @@
  * An enhanced MCP server for interacting with the Godot game engine.
  * Provides tools for launching the editor, running projects, capturing debug output,
  * scene management, script manipulation, and node operations.
+ *
+ * Based on @coding-solo/godot-mcp by Solomon Elias
+ * https://github.com/Coding-Solo/godot-mcp
+ *
+ * Added tools: set_script, read_script, write_script, list_scripts,
+ *              remove_node, get_scene_tree, set_node_property
  */
 import { fileURLToPath } from 'url';
 import { join, dirname, basename, normalize } from 'path';

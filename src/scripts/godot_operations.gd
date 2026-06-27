@@ -1,4 +1,7 @@
 #!/usr/bin/env -S godot --headless --script
+# Based on @coding-solo/godot-mcp by Solomon Elias
+# https://github.com/Coding-Solo/godot-mcp
+# Extended with: set_script, remove_node, get_scene_tree, set_node_property, get_node_type
 extends SceneTree
 
 var debug_mode = false

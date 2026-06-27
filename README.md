@@ -2,6 +2,10 @@
 
 An enhanced Model Context Protocol (MCP) server for the Godot game engine. Provides AI assistants with tools to launch the editor, run projects, manipulate scenes, manage scripts, and control node properties — all through a standardized MCP interface.
 
+> **Based on** [`@coding-solo/godot-mcp`](https://github.com/Coding-Solo/godot-mcp) by [Solomon Elias](https://github.com/Coding-Solo). That project provides the original core tools (launch editor, run project, scene management, UID tools). This fork adds script manipulation (`set_script`, `read_script`, `write_script`, `list_scripts`), scene inspection (`get_scene_tree`), node removal (`remove_node`), and property editing (`set_node_property`).
+
+Original project: **[Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp)** — MIT License.
+
 ## Features
 
 ### Core Tools
@@ -119,4 +123,6 @@ The compiled output goes to `build/`. The GDScript file is copied to `build/scri
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE) for details.
+
+This project is derived from [`@coding-solo/godot-mcp`](https://github.com/Coding-Solo/godot-mcp) (MIT, © Solomon Elias). The original core server architecture, GDScript headless operations pattern, and scene manipulation tools are based on that project.
