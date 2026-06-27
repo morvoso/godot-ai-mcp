@@ -1,0 +1,49 @@
+{
+  "name": "@morvoso/godot-ai-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Godot game engine with scene, script, and node manipulation tools",
+  "keywords": [
+    "godot",
+    "mcp",
+    "ai",
+    "game-dev",
+    "scene-management",
+    "script-editing"
+  ],
+  "homepage": "https://github.com/morvoso/godot-ai-mcp",
+  "bugs": {
+    "url": "https://github.com/morvoso/godot-ai-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/morvoso/godot-ai-mcp.git"
+  },
+  "license": "MIT",
+  "author": "morvoso",
+  "type": "module",
+  "bin": {
+    "godot-ai-mcp": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "src/scripts"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/copy-scripts.js",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
